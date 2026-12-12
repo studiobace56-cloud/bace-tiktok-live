@@ -1,32 +1,37 @@
-"""Free best-effort TikTok LIVE checks; never fabricate statuses or viewer counts."""
+"""TikTok LIVE status: best-effort, errors = unknown; no invented viewer counts."""
 import asyncio, json, datetime
 from pathlib import Path
 from TikTokLive import TikTokLiveClient
 
-HANDLES = ['lo6iq_pi4','kristiqnagenova','vivi_love350']
+HANDLES = json.loads(Path(__file__).with_name('hosts.json').read_text(encoding='utf-8'))
+LIMIT = asyncio.Semaphore(3)
 
-async def check(handle):
-    client = TikTokLiveClient(unique_id='@'+handle)
+async def check_one(handle):
+    client = None
     try:
-        # A failed request must NOT be interpreted as offline.
-        live = await asyncio.wait_for(client.is_live(), timeout=22)
-        if type(live) is not bool:
-            return {'handle':handle,'status':'unknown','viewers':None}
-        return {'handle':handle,'status':'live' if live else 'offline','viewers':None}
+        client = TikTokLiveClient(unique_id='@'+handle)
+        is_live = await asyncio.wait_for(client.is_live(), timeout=22)
+        if type(is_live) is not bool:
+            return {'handle':handle, 'status':'unknown','viewers':None}
+        return {'handle':handle,'status':'live' if is_live else 'offline','viewers':None}
     except Exception as exc:
-        print('Check failed for',handle,type(exc).__name__)
+        print('Check failed:',handle,type(exc).__name__)
         return {'handle':handle,'status':'unknown','viewers':None}
     finally:
         try:
-            await client.disconnect()
-        except Exception:
-            pass
+            if client: await asyncio.wait_for(client.disconnect(), timeout=3)
+        except Exception: pass
+
+async def check(handle):
+    async with LIMIT:
+        return await check_one(handle)
 
 async def main():
-    profiles = await asyncio.gather(*(check(h) for h in HANDLES))
-    result={'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'profiles':profiles}
-    Path('live-status.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(result)
+    profiles = await asyncio.gather(*(check(handle) for handle in HANDLES))
+    data = {'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'profiles':profiles}
+    Path('live-status.json').write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n',encoding='utf-8')
+    print(data)
 
-if __name__=='__main__':
+if __name__ == '__main__':
     asyncio.run(main())
+
