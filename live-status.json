@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T07:27:20.717935+00:00",
+  "checked_at": "2026-12-16T18:12:50.882197+00:00",
   "profiles": [
     {
       "handle": "kristiqnagenova",
@@ -28,7 +28,7 @@
     },
     {
       "handle": "svoboden5394",
-      "status": "offline",
+      "status": "live",
       "viewers": null
     },
     {
@@ -63,17 +63,17 @@
     },
     {
       "handle": "nemashto",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
       "handle": "discount.detect",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
       "handle": "jivkovivan",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
@@ -93,12 +93,12 @@
     },
     {
       "handle": "stefan.ivanov276",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
       "handle": "lifeforfollowersbace",
-      "status": "unknown",
+      "status": "offline",
       "viewers": null
     },
     {
