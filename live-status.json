@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T21:19:17.374732+00:00",
+  "checked_at": "2026-12-19T00:41:16.062678+00:00",
   "profiles": [
     {
       "handle": "kristiqnagenova",
@@ -63,17 +63,17 @@
     },
     {
       "handle": "nemashto",
-      "status": "unknown",
-      "viewers": null
-    },
-    {
-      "handle": "discount.detect",
       "status": "offline",
       "viewers": null
     },
     {
-      "handle": "jivkovivan",
+      "handle": "discount.detect",
       "status": "unknown",
+      "viewers": null
+    },
+    {
+      "handle": "jivkovivan",
+      "status": "offline",
       "viewers": null
     },
     {
