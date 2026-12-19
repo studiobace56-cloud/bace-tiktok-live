@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T15:48:08.559912+00:00",
+  "checked_at": "2026-12-19T19:21:32.975194+00:00",
   "profiles": [
     {
       "handle": "kristiqnagenova",
@@ -33,12 +33,12 @@
     },
     {
       "handle": "useruhk72zhxlk",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
       "handle": "user1501473338019",
-      "status": "offline",
+      "status": "live",
       "viewers": null
     },
     {
@@ -48,27 +48,27 @@
     },
     {
       "handle": "sunkata777",
-      "status": "offline",
-      "viewers": null
-    },
-    {
-      "handle": "delyanaa",
-      "status": "offline",
-      "viewers": null
-    },
-    {
-      "handle": "divata33",
       "status": "unknown",
       "viewers": null
     },
     {
-      "handle": "nemashto",
+      "handle": "delyanaa",
+      "status": "unknown",
+      "viewers": null
+    },
+    {
+      "handle": "divata33",
       "status": "offline",
       "viewers": null
     },
     {
+      "handle": "nemashto",
+      "status": "unknown",
+      "viewers": null
+    },
+    {
       "handle": "discount.detect",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
