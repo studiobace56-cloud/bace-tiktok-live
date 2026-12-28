@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T06:59:58.212200+00:00",
+  "checked_at": "2026-12-28T17:37:09.390894+00:00",
   "profiles": [
     {
       "handle": "kristiqnagenova",
@@ -53,7 +53,7 @@
     },
     {
       "handle": "delyanaa",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "handle": "discount.detect",
-      "status": "unknown",
+      "status": "offline",
       "viewers": null
     },
     {
