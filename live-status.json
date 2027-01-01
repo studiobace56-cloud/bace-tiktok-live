@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T12:50:02.171220+00:00",
+  "checked_at": "2027-01-01T20:34:51.272462+00:00",
   "profiles": [
     {
       "handle": "kristiqnagenova",
@@ -18,7 +18,7 @@
     },
     {
       "handle": "vivi_love350",
-      "status": "offline",
+      "status": "live",
       "viewers": null
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "handle": "svoboden5394",
-      "status": "offline",
+      "status": "live",
       "viewers": null
     },
     {
@@ -58,22 +58,22 @@
     },
     {
       "handle": "divata33",
-      "status": "unknown",
+      "status": "offline",
       "viewers": null
     },
     {
       "handle": "nemashto",
-      "status": "unknown",
+      "status": "live",
       "viewers": null
     },
     {
       "handle": "discount.detect",
-      "status": "unknown",
+      "status": "offline",
       "viewers": null
     },
     {
       "handle": "jivkovivan",
-      "status": "unknown",
+      "status": "offline",
       "viewers": null
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "handle": "gani_333",
-      "status": "offline",
+      "status": "unknown",
       "viewers": null
     },
     {
